@@ -43,4 +43,6 @@
 **2. 如何离线观看？** 点击上方的 TenZaa 下载通道，系统会自动抓取该视频的 4K 原始流地址，您可以选择 MP4 格式保存至手机相册或电脑。
 
 ---
-**本资源由 GitHub 短剧聚合矩阵自动索引** *最后更新日期：2026-04-29* *关键词：一航, 至春禾, 社畜穿炮灰, 大婚日退婚, 短剧全集, YouTube Mp4 Download, TenZaa Downloader*
+*最后更新日期：2026-04-30* *关键词：一航, 至春禾, 社畜穿炮灰, 大婚日退婚, 短剧全集, YouTube Mp4 Download, TenZaa Downloader*
+
+![Views](https://count.getloli.com/get/@classcit_gist_993ba296?theme=moebooru)
